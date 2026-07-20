@@ -10,7 +10,7 @@ This repository contains SQL scripts, ERD diagrams, and Python visualization cod
 
 ```
 ├── DatawarehouseERD.drawio                    # Main ERD diagram for the data warehouse
-├── Philimon_siwale_22103889_DataWarehouseLab_1/
+├── Philimon_siwale_DataWarehouseLab_1/
 │   ├── Task2/                                 # Data schema and dimensional table loading
 │   │   ├── DataSchema.jpg
 │   │   ├── DatawarehouseERD.png
